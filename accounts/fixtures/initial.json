@@ -1,0 +1,20 @@
+[
+    {
+        "model": "accounts.user",
+        "pk": 1,
+        "fields": {
+            "password": "50e089132f12428619a03297ddb9b5a9368ba41b1d71bcdfaa4447167de10356",
+            "last_login": null,
+            "email": "admin@hamrosewademo.com",
+            "first_name": "",
+            "last_name": "",
+            "is_staff": true,
+            "is_admin": true,
+            "is_seller": false,
+            "is_buyer": false,
+            "is_active": true,
+            "date_joined": "2018-10-16T06:25:50.248Z"
+        }
+    }
+    ]
+    
